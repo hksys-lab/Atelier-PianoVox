@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canto Coral - Atelier PianoVox</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style_coral.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+    </style>
+</head>
+<body>
+        <!-- Header -->
+<header>
+    <div class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/Logo.jpg" alt="Atelier PianoVox Logo" style="width: 150px; height: auto;">
+            </a>
+        </div>
+
+        <!-- Links Desktop -->
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="#tecnicas">Técnicas</a></li>
+            <li><a href="#vozes">Vozes</a></li>
+            <li><a href="#repertorio">Repertório</a></li>
+            <li><a href="#regente">Regente</a></li>
+        </ul>
+
+        <!-- Botão para Forms -->
+        <a href="#contato">
+            <button class="cta-btn">Aula Experimental</button>
+        </a>
+
+        <!-- Botão Hambúrguer -->
+        <div class="toggle_btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+
+    <!-- Menu Dropdown Mobile -->
+    <div class="dropdown_menu">
+        <li><a href="index.html">Início</a></li>
+            <li><a href="#tecnicas">Técnicas</a></li>
+            <li><a href="#vozes">Vozes</a></li>
+            <li><a href="#repertorio">Repertório</a></li>
+            <li><a href="#regente">Regente</a></li>
+        <li>
+            <a href="form.html" target="_blank">
+                <button class="cta-btn">Aula Experimental</button>
+            </a>
+        </li>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Cante em <span class="highlight">Harmonia</span></h1>
+                <p>Junte-se ao Coro Atelier PianoVox e experimente a magia de cantar coletivamente. Apresentações regulares, repertório rico e a alegria de fazer música em comunidade.</p>
+                <div class="hero-buttons">
+                    <a href="form.html" target="_blank" class="btn-primary">Quero Participar</a>
+                    <a href="#vozes" class="btn-secondary">Conheça o Coral</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <svg class="choir-illustration" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="personGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4A90C8;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2C5F8D;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="personGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#8B6BB7;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#6B4E9A;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="personGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#FFC000;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- Fileira de trás (3 pessoas) -->
+                    <!-- Pessoa 1 - esquerda trás -->
+                    <ellipse cx="150" cy="180" rx="35" ry="50" fill="url(#personGrad1)" opacity="0.8"/>
+                    <circle cx="150" cy="140" r="25" fill="url(#personGrad1)" opacity="0.8"/>
+                 
+                    
+                    <!-- Notas musicais da pessoa 1 -->
+                    <text x="120" y="120" font-size="16" fill="#FFD700" opacity="0.8">♪
+                        <animate attributeName="y" values="120;100;120" dur="2s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Pessoa 2 - centro trás -->
+                    <ellipse cx="250" cy="170" rx="40" ry="55" fill="url(#personGrad2)" opacity="0.9"/>
+                    <circle cx="250" cy="125" r="28" fill="url(#personGrad2)" opacity="0.9"/>
+                   
+                    
+                    <!-- Notas musicais da pessoa 2 -->
+                    <text x="220" y="110" font-size="18" fill="#FFD700" opacity="0.9">♫
+                        <animate attributeName="y" values="110;90;110" dur="2.3s" begin="0.3s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.3s" begin="0.3s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Pessoa 3 - direita trás -->
+                    <ellipse cx="350" cy="180" rx="35" ry="50" fill="url(#personGrad3)" opacity="0.8"/>
+                    <circle cx="350" cy="140" r="25" fill="url(#personGrad3)" opacity="0.8"/>
+                    
+                    
+                    <!-- Notas musicais da pessoa 3 -->
+                    <text x="370" y="120" font-size="16" fill="#FFD700" opacity="0.8">♪
+                        <animate attributeName="y" values="120;100;120" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2.5s" begin="0.6s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Fileira da frente (4 pessoas) -->
+                    <!-- Pessoa 4 - esquerda frente -->
+                    <ellipse cx="100" cy="280" rx="38" ry="55" fill="url(#personGrad2)"/>
+                    <circle cx="100" cy="235" r="27" fill="url(#personGrad2)"/>
+                  
+                    
+                    <!-- Notas musicais da pessoa 4 -->
+                    <text x="70" y="215" font-size="18" fill="#FFD700">♫
+                        <animate attributeName="y" values="215;195;215" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Pessoa 5 - centro-esquerda frente -->
+                    <ellipse cx="200" cy="290" rx="42" ry="58" fill="url(#personGrad1)"/>
+                    <circle cx="200" cy="242" r="30" fill="url(#personGrad1)"/>
+                   
+                    
+                    <!-- Notas musicais da pessoa 5 -->
+                    <text x="170" y="222" font-size="20" fill="#FFD700">♪
+                        <animate attributeName="y" values="222;202;222" dur="2.1s" begin="0.4s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" begin="0.4s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Pessoa 6 - centro-direita frente -->
+                    <ellipse cx="300" cy="290" rx="42" ry="58" fill="url(#personGrad3)"/>
+                    <circle cx="300" cy="242" r="30" fill="url(#personGrad3)"/>
+                  
+                    
+                    <!-- Notas musicais da pessoa 6 -->
+                    <text x="320" y="222" font-size="20" fill="#FFD700">♫
+                        <animate attributeName="y" values="222;202;222" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Pessoa 7 - direita frente -->
+                    <ellipse cx="400" cy="280" rx="38" ry="55" fill="url(#personGrad2)"/>
+                    <circle cx="400" cy="235" r="27" fill="url(#personGrad2)"/>
+                    
+                    
+                    <!-- Notas musicais da pessoa 7 -->
+                    <text x="420" y="215" font-size="18" fill="#FFD700">♪
+                        <animate attributeName="y" values="215;195;215" dur="2.6s" begin="0.7s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="0.7s" repeatCount="indefinite"/>
+                    </text>
+                    
+                    <!-- Ondas sonoras coletivas -->
+                    <circle cx="250" cy="200" r="80" fill="none" stroke="#FFD700" stroke-width="3" opacity="0.3">
+                        <animate attributeName="r" values="80;120;80" dur="3s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.1;0.4;0.1" dur="3s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="250" cy="200" r="100" fill="none" stroke="#4A90C8" stroke-width="2" opacity="0.2">
+                        <animate attributeName="r" values="100;140;100" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.05;0.3;0.05" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+                    </circle>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="section-header">
+            <h2>Por Que Cantar no Coral?</h2>
+            <p>Descubra os benefícios de fazer parte de um grupo coral</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-users feature-icon"></i>
+                <h3>Comunidade Musical</h3>
+                <p>Faça parte de um grupo acolhedor de pessoas que compartilham o amor pela música e pela arte coral.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-brain feature-icon"></i>
+                <h3>Desenvolvimento Musical</h3>
+                <p>Aprenda técnica vocal, leitura de partitura, harmonia e trabalho em conjunto com orientação profissional.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-microphone feature-icon"></i>
+                <h3>Apresentações Regulares</h3>
+                <p>Participe de apresentações em eventos culturais, teatros e espaços da região de Jacareí.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-music feature-icon"></i>
+                <h3>Repertório Diverso</h3>
+                <p>Cante músicas sacras, clássicas, populares e contemporâneas em diferentes idiomas e estilos.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-heart feature-icon"></i>
+                <h3>Bem-Estar e Saúde</h3>
+                <p>Reduza o estresse, melhore a respiração e desfrute dos benefícios terapêuticos do canto em grupo.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-star feature-icon"></i>
+                <h3>Regência Profissional</h3>
+                <h3>Rodrigo Rangel</h3>
+                <p>Tenha a orientação de um maestro experiente e preparador vocal de excelência.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Técnica -->
+    <section class="technique" id="tecnicas">
+        <div class="section-header">
+            <h2>Técnicas Vocais que Você Vai Aprender</h2>
+            <p>Fundamentos essenciais para cantar com saúde e qualidade</p>
+        </div>
+        <div class="technique-content">
+            <div class="technique-text">
+                <h3>Metodologia Completa de Canto</h3>
+                <ul class="technique-list">
+                    <li>
+                        <i class="fas fa-lungs"></i>
+                        <div>
+                            <strong>Respiração Diafragmática</strong>
+                            Aprenda a respirar corretamente, usando o diafragma para sustentação e controle vocal.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-volume-up"></i>
+                        <div>
+                            <strong>Apoio e Projeção Vocal</strong>
+                            Técnicas para projetar sua voz com potência sem forçar as cordas vocais.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-wave-square"></i>
+                        <div>
+                            <strong>Controle de Afinação</strong>
+                            Exercícios para desenvolver ouvido musical e precisão nas notas.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-sliders-h"></i>
+                        <div>
+                            <strong>Extensão Vocal</strong>
+                            Amplie sua tessitura vocal de forma saudável e progressiva.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-palette"></i>
+                        <div>
+                            <strong>Timbre e Expressão</strong>
+                            Desenvolva seu timbre único e aprenda a transmitir emoção através da voz.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <strong>Saúde Vocal</strong>
+                            Cuidados essenciais para manter suas cordas vocais sempre saudáveis.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="technique-visual">
+                <svg width="100%" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Vocal cords representation -->
+                    <ellipse cx="200" cy="250" rx="120" ry="180" fill="none" stroke="#FFD700" stroke-width="3" opacity="0.3">
+                        <animate attributeName="rx" values="120;140;120" dur="3s" repeatCount="indefinite"/>
+                    </ellipse>
+                    <ellipse cx="200" cy="250" rx="90" ry="150" fill="none" stroke="#8B0000" stroke-width="3" opacity="0.3">
+                        <animate attributeName="rx" values="90;110;90" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+                    </ellipse>
+                    <ellipse cx="200" cy="250" rx="60" ry="120" fill="none" stroke="#FFD700" stroke-width="3" opacity="0.3">
+                        <animate attributeName="rx" values="60;80;60" dur="3s" begin="1s" repeatCount="indefinite"/>
+                    </ellipse>
+                    
+                    <!-- Center glow -->
+                    <circle cx="200" cy="250" r="40" fill="#FFD700" opacity="0.2">
+                        <animate attributeName="r" values="40;60;40" dur="2s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.2;0.4;0.2" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voices Section -->
+    <section class="voices" id="vozes">
+        <div class="section-header">
+            <h2>Naipes do Coral</h2>
+            <p>Encontre seu lugar na harmonia vocal</p>
+        </div>
+        <div class="voices-grid">
+            <div class="voice-card">
+                <span class="voice-badge">Vozes Femininas</span>
+                <h3>Soprano</h3>
+                <p>A voz mais aguda do coral, responsável pelas melodias brilhantes e expressivas que se destacam nas harmonias.</p>
+                <div class="voice-range">
+                    <i class="fas fa-music"></i>
+                    <div>
+                        <strong>Tessitura:</strong> Dó4 a Lá5 (aproximadamente)
+                    </div>
+                </div>
+            </div>
+
+            <div class="voice-card">
+                <span class="voice-badge">Vozes Femininas</span>
+                <h3>Contralto</h3>
+                <p>Voz feminina mais grave, traz riqueza e profundidade às harmonias, sustentando a base das vozes femininas.</p>
+                <div class="voice-range">
+                    <i class="fas fa-music"></i>
+                    <div>
+                        <strong>Tessitura:</strong> Fá3 a Ré5 (aproximadamente)
+                    </div>
+                </div>
+            </div>
+
+            <div class="voice-card">
+                <span class="voice-badge">Vozes Masculinas</span>
+                <h3>Tenor</h3>
+                <p>Voz masculina mais aguda, adiciona brilho e clareza às harmonias masculinas, muitas vezes com linhas melódicas.</p>
+                <div class="voice-range">
+                    <i class="fas fa-music"></i>
+                    <div>
+                        <strong>Tessitura:</strong> Dó3 a Lá4 (aproximadamente)
+                    </div>
+                </div>
+            </div>
+
+            <div class="voice-card">
+                <span class="voice-badge">Vozes Masculinas</span>
+                <h3>Baixo</h3>
+                <p>A voz mais grave do coral, proporciona a base harmônica e a fundação sobre a qual todas as outras vozes se apoiam.</p>
+                <div class="voice-range">
+                    <i class="fas fa-music"></i>
+                    <div>
+                        <strong>Tessitura:</strong> Mi2 a Dó4 (aproximadamente)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Repertoire Section -->
+    <section class="repertoire" id="repertorio">
+        <div class="section-header">
+            <h2>Nosso Repertório</h2>
+            <p>Diversidade musical para todas as ocasiões</p>
+        </div>
+        <div class="repertoire-list">
+            <div class="repertoire-item">
+                <i class="fas fa-church"></i>
+                <div>
+                    <h4>Música Sacra</h4>
+                    <p>Canções religiosas</p>
+                </div>
+            </div>
+
+            <div class="repertoire-item">
+                <i class="fas fa-theater-masks"></i>
+                <div>
+                    <h4>Clássico e Erudito</h4>
+                    <p>Obras de grandes compositores da música coral</p>
+                </div>
+            </div>
+
+            <div class="repertoire-item">
+                <i class="fas fa-globe-americas"></i>
+                <div>
+                    <h4>Música Popular Brasileira</h4>
+                    <p>MPB, bossa nova</p>
+                </div>
+            </div>
+
+            <div class="repertoire-item">
+                <i class="fas fa-film"></i>
+                <div>
+                    <h4>Cinema e Musicais</h4>
+                    <p>Trilhas sonoras e temas de filmes famosos</p>
+                </div>
+            </div>
+
+            <div class="repertoire-item">
+                <i class="fas fa-language"></i>
+                <div>
+                    <h4>Repertório Internacional</h4>
+                    <p>Músicas em latim, inglês, italiano, alemão</p>
+                </div>
+            </div>
+
+            <div class="repertoire-item">
+                <i class="fas fa-snowflake"></i>
+                <div>
+                    <h4>Repertório Temático</h4>
+                    <p>Natal, páscoa, festas juninas e datas especiais</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Section -->
+    <section class="features" style="background: white;" id="regente">
+        <div class="section-header">
+            <h2>Regente e Preparador Vocal</h2>
+            <p>Maestro com vasta experiência coral</p>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; background: var(--bg-light); padding: 3rem; border-radius: 20px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);">
+           <div style="text-align: center; margin-bottom: 2rem;">
+                <img src="img/new img/Rodrigo Profile Oficial - Copia.jpg" class="teacher-image" viewBox="0 0 150 150"></img>
+                <h3 style="font-size: 2rem; margin-top: 1rem; color: var(--text-dark);">Rodrigo Rangel</h3>
+                <p style="color: var(--primary); font-weight: bold; font-size: 1.2rem;">Cantor, Regente & Compositor</p>
+            </div>
+            
+            <div style="color: #666; line-height: 1.8; margin-bottom: 2rem;">
+                <p style="margin-bottom: 1rem;">Como regente, desenvolveu desde 2015 a <strong>Oficina de Canto Coral pela Fundação Cultural de Jacareí</strong> até 2018, formando dezenas de coralistas.</p>
+                
+                <p style="margin-bottom: 1rem;">Fundou o primeiro <strong>"Coro Jovem de Jacarehy"</strong> (2018-2023) tendo atuado como regente e preparador vocal, levando o grupo a diversas apresentações em teatros e eventos culturais da região.</p>
+                
+                <p style="margin-bottom: 1rem;">Atuou como <strong>Pianista/Preparador Vocal do Coro Jovem de Jacarehy</strong> (2018 a 2023), desenvolvendo técnica vocal em grupo e preparando repertórios complexos.</p>
+                
+                <p style="margin-bottom: 1rem;">Atualmente é regente do <strong>"Coro Atelier PianoVox"</strong>, onde aplica sua vasta experiência coral combinando técnica vocal, interpretação musical e trabalho em equipe.</p>
+                
+                <p style="margin-bottom: 1rem;">Sua formação como tenor profissional, com estudos em Barcelona e experiência operística no <strong>Theatro São Pedro (SP)</strong>, enriquece seu trabalho como preparador vocal do coral.</p>
+            </div>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+                <span style="padding: 0.5rem 1rem; background: white; border-radius: 50px; font-size: 0.9rem; color: #666;">Fundação Cultural de Jacareí</span>
+                <span style="padding: 0.5rem 1rem; background: white; border-radius: 50px; font-size: 0.9rem; color: #666;">Coro Jovem de Jacarehy</span>
+                <span style="padding: 0.5rem 1rem; background: white; border-radius: 50px; font-size: 0.9rem; color: #666;">Teatro São Pedro (SP)</span>
+            </div>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://www.instagram.com/atelierpianovox/" target="_blank" style="width: 45px; height: 45px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: var(--transition);">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rodrigorangeltenor@gmail.com" target="_blank" style="width: 45px; height: 45px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: var(--transition);">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="features" style="background: var(--bg-light);">
+        <div class="section-header">
+            <h2>Perguntas Frequentes</h2>
+            <p>Tire suas dúvidas sobre o canto coral</p>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Preciso ter experiência para entrar no coral?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Não! O coral é aberto para todos os níveis, desde iniciantes até cantores experientes. O importante é ter vontade de aprender e amor pela música. O regente fará uma avaliação para identificar seu naipe vocal.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Preciso saber ler partitura?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Não é necessário! Muitos coralistas aprendem a ler partitura durante os ensaios. No início, você pode aprender suas linhas melódicas por imitação e com o apoio do pianista acompanhador.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Quantas apresentações são feitas por ano?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    O coral realiza apresentações regulares em eventos culturais, datas comemorativas e recitais próprios. Em média, são 2 a 6 apresentações anuais, sempre de acordo com o calendário cultural da região.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Qual a idade mínima para participar?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Recomendamos a partir dos 14 anos. Para adultos não há idade máxima - o coral é uma atividade maravilhosa para todas as idades!
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Posso faltar aos ensaios?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    A presença regular é importante para o desenvolvimento do grupo e para que você aprenda bem o repertório. No entanto, entendemos que eventualmente podem surgir imprevistos. O importante é avisar o regente com antecedência.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Há uniforme ou traje especial?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Para apresentações, o coral adota um traje padronizado (geralmente preto ou combinado). Os ensaios são livres, com roupas confortáveis. Detalhes sobre vestimenta serão informados ao ingressar no grupo.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campo para o Form -->
+    <section class="cta-section" id="contato">
+        <h2>Venha Cantar Conosco!</h2>
+        <p>Entre em contato e agende sua primeira visita. Venha conhecer o coral e descobrir a alegria de cantar em grupo!</p>
+        <a href="form.html" target="_blank" class="btn-secondary" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+            Agendar Aula Experimental Grátis
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Atelier PianoVox</h3>
+                <p>Mais que uma escola de música, um espaço personalizado e acolhedor. Seus idealizadores, Rodrigo Rangel e Shell Colombani, não terceirizam suas aulas prezando pela qualidade e excelência no ensino desde 2019.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/atelierpianovox/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send?phone=5512981691616" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:atelierpianovox@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Cursos</h3>
+                <a href="piano.html">Piano</a>
+                <a href="canto.html">Canto Particular</a>
+                <a href="coral.html">Canto Coral</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Links Rápidos</h3>
+                <a href="index.html">Página Inicial</a>
+                <a href="index.html#professores">Professores</a>
+                <a href="index.html#depoimentos">Depoimentos</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p><i class="fas fa-map-marker-alt"></i> R. Floriano Peixoto, 109 - Centro<br>Jacareí - SP, 12308-030</p>
+                <p><i class="fas fa-phone"></i> (12) 98129-2381<br><i class="fas fa-phone"></i> (12) 98169-1616</p>
+                <p><i class="fas fa-clock"></i> Seg a Sex: 9h às 20h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Atelier PianoVox. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="coral.js"></script>
+</body>
+</html>

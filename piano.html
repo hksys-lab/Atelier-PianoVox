@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Piano - Atelier PianoVox</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style_piano.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <!-- Header -->
+<header>
+    <div class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/Logo.jpg" alt="Atelier PianoVox Logo" style="width: 150px; height: auto;">
+            </a>
+        </div>
+
+        <!-- Links Desktop -->
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="#sobre">Sobre o Curso</a></li>
+            <li><a href="#niveis">Níveis</a></li>
+            <li><a href="#professor">Professora</a></li>
+        </ul>
+
+        <!-- Botão para Forms -->
+        <a href="#contato">
+            <button class="cta-btn">Aula Experimental</button>
+        </a>
+
+        <!-- Botão Hambúrguer -->
+        <div class="toggle_btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+
+    <!-- Menu Dropdown Mobile -->
+    <div class="dropdown_menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="#sobre">Sobre o Curso</a></li>
+        <li><a href="#niveis">Níveis</a></li>
+        <li><a href="#professor">Professora</a></li>
+        <li>
+            <a href="https://api.whatsapp.com/send?phone=5512981292381&text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20curso%20de%20piano" target="_blank">
+                <button class="cta-btn">Aula Experimental</button>
+            </a>
+        </li>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Curso de <span class="highlight">Piano</span></h1>
+                <p>Descubra o mundo fascinante do piano clássico e erudito. Aprenda com metodologia exclusiva e com a professora altamente qualificada.</p>
+                <div class="hero-buttons">
+                    <a href="https://api.whatsapp.com/send?phone=5512981292381&text=Olá!%20Eu%20gostaria%20de%20realizar%20a%20aula%20experimental%20de%20piano" target="_blank" class="btn-primary">Agendar Aula Experimental</a>
+                    <a href="#sobre" class="btn-secondary">Saiba Mais</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <svg class="piano-illustration" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="pianoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2d2d2d;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Piano  -->
+                    <rect x="50" y="100" width="400" height="250" fill="url(#pianoGrad)" rx="15"/>
+
+                    <!-- Teclas brancas -->
+                    <rect x="70" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+                    <rect x="120" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+                    <rect x="170" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+                    <rect x="220" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+                    <rect x="270" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+                    <rect x="320" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+                    <rect x="370" y="150" width="45" height="180" fill="white" stroke="#ddd" stroke-width="2" rx="5"/>
+
+                    <!-- Teclas Pretas -->
+                    <rect x="105" y="150" width="25" height="110" fill="#1a1a1a" rx="3"/>
+                    <rect x="155" y="150" width="25" height="110" fill="#1a1a1a" rx="3"/>
+                    <rect x="255" y="150" width="25" height="110" fill="#1a1a1a" rx="3"/>
+                    <rect x="305" y="150" width="25" height="110" fill="#1a1a1a" rx="3"/>
+                    <rect x="355" y="150" width="25" height="110" fill="#1a1a1a" rx="3"/>
+
+                    <!-- Circulos sobre o piano -->
+                    <circle cx="150" cy="70" r="25" fill="#FFD700" opacity="0.3"/>
+                    <circle cx="250" cy="50" r="30" fill="#8B0000" opacity="0.3"/>
+                    <circle cx="350" cy="65" r="20" fill="#FFD700" opacity="0.3"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Textos sobre os Blocos -->
+    <section class="features" id="sobre">
+        <div class="section-header">
+            <h2>Por Que Escolher Nosso Curso de Piano?</h2>
+            <p>Metodologia exclusiva com foco em resultados reais</p>
+        </div>
+
+    <!-- Blocos dinâmicos -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-user-graduate feature-icon"></i>
+                <h3>Aulas Individuais</h3>
+                <p>Atenção personalizada em aulas de 50 minutos, respeitando seu ritmo e objetivos.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-book feature-icon"></i>
+                <h3>Material Incluso</h3>
+                <p>Todo material didático fornecido, sem custos adicionais.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-music feature-icon"></i>
+                <h3>Técnica Clássica</h3>
+                <p>Fundamentos sólidos do piano clássico e erudito com excelência.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-star feature-icon"></i>
+                <h3>Recitais Regulares</h3>
+                <p>Oportunidade de performance em recitais e eventos culturais.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-laptop feature-icon"></i>
+                <h3>Presencial ou Online</h3>
+                <p>Flexibilidade total: escolha entre aulas presenciais ou online.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-certificate feature-icon"></i>
+                <h3>Professora Especializada</h3>
+                <h3>Shell Colombani</h3>
+                <p>Formação internacional e experiência comprovada.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Metodologia -->
+    <section class="methodology">
+        <div class="section-header">
+            <h2>Nossa Metodologia</h2>
+            <p>Ensino estruturado para seu desenvolvimento completo</p>
+        </div>
+        <div class="methodology-content">
+            <div class="methodology-text">
+                <h3>Abordagem Pedagógica Exclusiva</h3>
+                <ul class="methodology-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Avaliação Inicial</strong>
+                            Identificamos seu nível atual e traçamos um plano personalizado de estudos.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Técnica Fundamental</strong>
+                            Postura, digitação e exercícios para desenvolvimento motor e muscular.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Repertório Progressivo</strong>
+                            Peças cuidadosamente selecionadas do iniciante ao avançado.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Teoria Musical</strong>
+                            Leitura de partituras, harmonia e análise musical integradas à prática.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Performance</strong>
+                            Preparação para apresentações públicas com confiança e segurança.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="methodology-visual">
+                <svg width="100%" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="200" cy="200" r="150" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.3"/>
+                    <circle cx="200" cy="200" r="120" fill="none" stroke="#8B0000" stroke-width="2" opacity="0.3"/>
+                    <circle cx="200" cy="200" r="90" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.3"/>
+                    <circle cx="200" cy="200" r="60" fill="#8B0000" opacity="0.2"/>
+                    <text x="200" y="210" text-anchor="middle" fill="white" font-size="24" font-weight="bold">Piano</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Níveis -->
+
+    <!-- Textos Sobre os blocos 2-->
+    <section class="levels" id="niveis">
+        <div class="section-header">
+            <h2>Níveis de Aprendizado</h2>
+            <p>Desde o primeiro contato até o domínio avançado</p>
+        </div>
+
+        <!-- Blocos de Níveis-->
+        <div class="levels-grid">
+            <div class="level-card">
+                <span class="level-badge">Iniciante</span>
+                <h3>Primeiros Passos</h3>
+                <p>Para quem nunca teve contato com o piano ou está recomeçando.</p>
+                <ul class="level-topics">
+                    <li><i class="fas fa-music"></i> Postura e posicionamento das mãos</li>
+                    <li><i class="fas fa-music"></i> Leitura básica de partituras</li>
+                    <li><i class="fas fa-music"></i> Escalas e arpejos simples</li>
+                    <li><i class="fas fa-music"></i> Peças para iniciantes</li>
+                    <li><i class="fas fa-music"></i> Noções de ritmo e tempo</li>
+                </ul>
+            </div>
+
+            <div class="level-card">
+                <span class="level-badge">Intermediário</span>
+                <h3>Desenvolvimento Técnico</h3>
+                <p>Aprofundamento técnico e repertório mais elaborado.</p>
+                <ul class="level-topics">
+                    <li><i class="fas fa-music"></i> Técnica avançada de digitação</li>
+                    <li><i class="fas fa-music"></i> Estudos de Czerny e Hanon</li>
+                    <li><i class="fas fa-music"></i> Peças de Bach e Mozart</li>
+                    <li><i class="fas fa-music"></i> Harmonia e análise musical</li>
+                    <li><i class="fas fa-music"></i> Dinâmica e expressão</li>
+                </ul>
+            </div>
+
+            <div class="level-card">
+                <span class="level-badge">Avançado</span>
+                <h3>Aperfeiçoamento Profissional</h3>
+                <p>Repertório complexo e preparação para performances.</p>
+                <ul class="level-topics">
+                    <li><i class="fas fa-music"></i> Obras de Chopin, Liszt, Debussy</li>
+                    <li><i class="fas fa-music"></i> Interpretação musical profunda</li>
+                    <li><i class="fas fa-music"></i> Técnica virtuosística</li>
+                    <li><i class="fas fa-music"></i> Preparação para recitais</li>
+                    <li><i class="fas fa-music"></i> Análise de grandes obras</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Professores -->
+    <section class="features" id="professor" style="background: white;">
+        <div class="section-header">
+            <h2>Sua Professora</h2>
+            <p>Excelência e dedicação no ensino de piano</p>
+        </div>
+
+        <!-- Bloco da Professora -->
+        <div style="max-width: 800px; margin: 0 auto; background: var(--bg-light); padding: 3rem; border-radius: 20px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <img src="img/new img/Shelida Profile Oficial - Copia.jpeg" class="teacher-image" viewBox="0 0 150 150"></img>
+                <h3 style="font-size: 2rem; margin-top: 1rem; color: var(--text-dark);">Shell Colombani</h3>
+                <p style="color: var(--primary); font-weight: bold; font-size: 1.2rem;">Pianista & Cantora</p>
+            </div>
+            
+            <div style="color: #666; line-height: 1.8; margin-bottom: 2rem;">
+                <p style="margin-bottom: 1rem;">Natural de Santo André, começou seus estudos de piano aos 5 anos, na Academia Musical Monte Castelo. Estudou no <strong>Centro de Estudos da Yamaha em Tsuchiura (Japão)</strong>, em 2007.</p>
+                
+                <p style="margin-bottom: 1rem;">Ao retornar ao país deu continuidade aos estudos com Marina Garuffi (USP). Se especializou em peças avançadas com Cleide Heiland (Dramático de SP/USP).</p>
+                
+                <p style="margin-bottom: 1rem;">Cursando Licenciatura em Música pela UNIMES, participou do II Master Class de piano da <strong>USP</strong>, com Luiz Senise e Eduardo Monteiro.</p>
+                
+                <p style="margin-bottom: 1rem;">Participou do Masterclass com Maria Taylor docente diretora da <strong>Temple University (USA)</strong>, onde contemplou o sistema de diagnóstico destinado a resolver os problemas musicais e fisiológicos da interpretação do piano, denominado "Coreografia das Mãos ou Abordagem Taubman".</p>
+            </div>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+                <span style="padding: 0.5rem 1rem; background: white; border-radius: 50px; font-size: 0.9rem; color: #666;">Japão (Tsuchiura)</span>
+                <span style="padding: 0.5rem 1rem; background: white; border-radius: 50px; font-size: 0.9rem; color: #666;">USP</span>
+                <span style="padding: 0.5rem 1rem; background: white; border-radius: 50px; font-size: 0.9rem; color: #666;">Temple University (USA)</span>
+            </div>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <a href="https://www.instagram.com/_shellcolombani/" target="_blank" style="width: 45px; height: 45px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: var(--transition);">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shellcolombani@gmail.com" target="_blank" style="width: 45px; height: 45px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: var(--transition);">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção FAQ -->
+
+    <!-- Textos sobre os FAQ -->
+    <section class="features" style="background: var(--bg-light);">
+        <div class="section-header">
+            <h2>Perguntas Frequentes</h2>
+            <p>Tire suas dúvidas sobre o curso de piano</p>
+        </div>
+
+        <!-- FAQ Blocos-->
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Preciso ter piano em casa?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Idealmente sim, para praticar entre as aulas. Recomendamos no mínimo um teclado de 61 teclas, mas o ideal é ter um piano acústico ou digital de 88 teclas. Podemos orientar você na escolha do instrumento adequado.
+                </p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Preciso levar meu piano para a escola?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Não. Nossa escola disponibiliza um piano de armário acústico para as aulas presenciais.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Quanto tempo leva para aprender piano?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Depende da dedicação e frequência de prática. Com prática regular (30-60 minutos diários), você pode tocar peças simples em 3-6 meses. O desenvolvimento contínuo é uma jornada de anos, mas os resultados aparecem desde as primeiras aulas.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Posso fazer aulas online?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Sim! Oferecemos aulas online com a mesma qualidade das presenciais. Você precisa de uma boa conexão de internet, um dispositivo com câmera e seu instrumento. A metodologia é adaptada para o formato online com excelentes resultados.
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Qual a idade mínima para começar?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    Recomendamos a partir dos 5-6 anos, quando a criança já tem coordenação motora e concentração adequadas. Para adultos, não há idade máxima - nunca é tarde para começar a aprender piano!
+                </p>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">
+                    <i class="fas fa-question-circle"></i> Como funciona a aula experimental?
+                </h3>
+                <p style="color: #666; line-height: 1.6;">
+                    A aula experimental é gratuita e dura 50 minutos. Nela, fazemos uma avaliação do seu nível (se tiver experiência prévia), apresentamos nossa metodologia e você tem a oportunidade de conhecer a professora e o espaço. Agende pelo WhatsApp!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Agenda -->
+    <section class="cta-section" id="contato">
+        <h2>Comece Sua Jornada Musical Hoje!</h2>
+        <p>Agende sua aula experimental gratuita e descubra o pianista que existe em você</p>
+        <a href="form.html" target="_blank" class="btn-secondary">
+            <i class="fab fa-whatsapp"></i> Agendar Aula Experimental Grátis
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Atelier PianoVox</h3>
+                <p>Mais que uma escola de música, um espaço personalizado e acolhedor. Seus idealizadores, Rodrigo Rangel e Shell Colombani, não terceirizam suas aulas prezando pela qualidade e excelência no ensino desde 2019.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/atelierpianovox/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://api.whatsapp.com/send?phone=5512981292381" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:atelierpianovox@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Cursos</h3>
+                <a href="piano.html">Piano</a>
+                <a href="canto.html">Canto Particular</a>
+                <a href="coral.html">Canto Coral</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Links Rápidos</h3>
+                <a href="index.html">Página Inicial</a>
+                <a href="index.html#professores">Professores</a>
+                <a href="index.html#depoimentos">Depoimentos</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p><i class="fas fa-map-marker-alt"></i> R. Floriano Peixoto, 109 - Centro<br>Jacareí - SP, 12308-030</p>
+                <p><i class="fas fa-phone"></i> (12) 98129-2381<br><i class="fas fa-phone"></i> (12) 98169-1616</p>
+                <p><i class="fas fa-clock"></i> Seg a Sex: 9h às 20h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Atelier PianoVox. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="piano.js" module></script>
+</body>
+</html>
